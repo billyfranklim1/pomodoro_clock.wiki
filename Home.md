@@ -1,1 +1,1 @@
-Welcome to the pomodoro_clock wiki!
+* [What is the Pomodoro Technique?](https://github.com/billyfranklim1/pomodoro_clock/wiki/What-is-the-Pomodoro-Technique%3F)
